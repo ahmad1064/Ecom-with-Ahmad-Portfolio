@@ -1,0 +1,47 @@
+export const projectsData = [
+  {
+    id: "urbancart-custom",
+    name: "UrbanCart",
+    category: "Custom E-commerce Website Development",
+    liveUrl: "https://myurbancart.netlify.app/",
+    image: "/images/project-urbancart.png",
+    imageAlt: "UrbanCart custom e-commerce website storefront preview",
+    description:
+      "UrbanCart is an e-commerce website developed through custom coding. The project demonstrates my ability to build modern online shopping experiences and develop digital solutions for e-commerce businesses.",
+    highlights: [
+      "Custom website development",
+      "E-commerce interface",
+      "Product presentation",
+      "Responsive design",
+      "Online store experience",
+      "E-commerce marketing potential",
+    ],
+    primaryCta: "Live Preview",
+    secondaryCta: "Visit Website",
+    previewLabel: "Custom Coded Storefront",
+    domainDisplay: "myurbancart.netlify.app",
+  },
+  {
+    id: "urbancart-shopify",
+    name: "UrbanCart Shopify",
+    category: "Shopify Store Development & E-commerce Marketing",
+    liveUrl: "https://urbancart-q95zkan4.myshopify.com/",
+    image: "/images/project-shopify.png",
+    imageAlt: "UrbanCart Shopify e-commerce store preview",
+    description:
+      "An e-commerce store built using Shopify, demonstrating store setup, design customization, product management, and online business development. The project also represents my ability to support e-commerce brands through social media marketing and product promotion.",
+    highlights: [
+      "Shopify Store Setup",
+      "Shopify Store Design",
+      "Product Management",
+      "Store Customization",
+      "Social Media Marketing",
+      "Organic Product Promotion",
+      "Meta Advertising Strategy",
+    ],
+    primaryCta: "Visit Shopify Store",
+    secondaryCta: "View Project",
+    previewLabel: "Shopify Storefront & Marketing",
+    domainDisplay: "urbancart-q95zkan4.myshopify.com",
+  },
+];
